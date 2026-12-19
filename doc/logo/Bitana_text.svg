@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="816"
+   height="1056"
+   viewBox="0 0 816 1056"
+   sodipodi:docname="Bitana_text.pdf"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1">
+    <inkscape:page
+       x="0"
+       y="0"
+       inkscape:label="1"
+       id="page1"
+       width="816"
+       height="1056"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <g
+     id="g1"
+     inkscape:groupmode="layer"
+     inkscape:label="1">
+    <g
+       id="g2" />
+    <g
+       id="g3">
+      <path
+         style="font-size:144px;font-family:'Cybersky Free Trial'"
+         d="M 56.16,-14.976 H 6.192 V 0 H 56.16 c 11.808,0 21.456,-11.232 21.456,-25.2 h -15.12 c 0,5.904 -3.312,10.224 -6.336,10.224 z m 21.456,-33.696 c 0,-11.232 -8.928,-20.448 -19.872,-20.448 H 6.192 v 14.976 h 51.552 c 2.736,0 4.752,2.448 4.752,5.472 0,3.024 -2.016,5.472 -4.752,5.472 H 6.192 v 14.976 h 51.552 c 10.944,0 19.872,-9.072 19.872,-20.448 z M 104.54407,0 V -69.12 H 89.568073 V 0 Z m 34.99199,-54.144 V -69.12 h -25.92 v 14.976 z m 25.632,-14.976 c -13.968,0 -25.2,11.232 -25.2,25.2 V 0 h 14.976 v -43.92 c 0,-5.616 4.608,-10.224 10.224,-10.224 h 14.112 V -69.12 Z m 84.09613,29.376 V -69.12 h -33.264 c -16.704,0 -30.384,12.672 -30.384,28.224 V 0 h 14.976 v -25.488 h 22.896 c 0,0 0,0 0,0 3.168,0 6.048,1.152 8.208,3.168 1.152,1.152 2.448,3.024 2.448,5.76 V 0 h 15.12 v -16.56 c 0,-6.048 -2.592,-11.952 -7.056,-16.416 -4.896,-4.896 -11.664,-7.632 -18.864,-7.632 l -22.752,0.144 v -0.432 c 0,-7.2 6.912,-13.248 15.408,-13.248 h 18.144 v 14.4 z M 276.33629,0 v -45.936 h -14.976 V 0 Z m 17.712,-69.12 h -21.744 v 14.976 h 21.744 c 8.928,0 16.272,7.344 16.272,16.416 V 0 h 15.12 v -37.728 c 0,-17.28 -14.112,-31.392 -31.392,-31.392 z m 106.84809,29.376 V -69.12 h -33.264 c -16.704,0 -30.384,12.672 -30.384,28.224 V 0 h 14.976 v -25.488 h 22.896 c 0,0 0,0 0,0 3.168,0 6.048,1.152 8.208,3.168 1.152,1.152 2.448,3.024 2.448,5.76 V 0 h 15.12 v -16.56 c 0,-6.048 -2.592,-11.952 -7.056,-16.416 -4.896,-4.896 -11.664,-7.632 -18.864,-7.632 l -22.752,0.144 v -0.432 c 0,-7.2 6.912,-13.248 15.408,-13.248 h 18.144 v 14.4 z"
+         id="text3"
+         transform="matrix(1.3333333,0,0,1.3333333,75.733333,210)"
+         aria-label="Bitana" />
+    </g>
+  </g>
+</svg>
