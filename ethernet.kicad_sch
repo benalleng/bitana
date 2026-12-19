@@ -3765,7 +3765,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "bitaxe:Ag5405"
+		(symbol "bitana:Ag5405"
 			(pin_names
 				(offset 1.016)
 			)
@@ -3788,7 +3788,7 @@
 					)
 				)
 			)
-			(property "Footprint" "bitaxe:Silvertel_Ag5400_SIL-10"
+			(property "Footprint" "bitana:Silvertel_Ag5400_SIL-10"
 				(at 0 -17.78 0)
 				(effects
 					(font
@@ -10696,7 +10696,7 @@
 		(uuid "3a30df62-57bb-41e3-b0f6-1af174eea9d5")
 	)
 	(symbol
-		(lib_id "bitaxe:Ag5405")
+		(lib_id "bitana:Ag5405")
 		(at 177.8 241.3 0)
 		(unit 1)
 		(body_style 1)
@@ -10728,7 +10728,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "bitaxe:Silvertel_Ag5400_SIL-10"
+		(property "Footprint" "bitana:Silvertel_Ag5400_SIL-10"
 			(at 177.8 241.3 0)
 			(hide yes)
 			(show_name no)

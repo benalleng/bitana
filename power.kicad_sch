@@ -655,7 +655,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "bitaxe:TPS546D24"
+		(symbol "bitana:TPS546D24"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -681,7 +681,7 @@
 					)
 				)
 			)
-			(property "Footprint" "bitaxe:LQFN40-CLIP"
+			(property "Footprint" "bitana:LQFN40-CLIP"
 				(at 0 26.67 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1491,7 +1491,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "bitaxe:net-tie"
+		(symbol "bitana:net-tie"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5234,7 +5234,7 @@
 				)
 			)
 		)
-		(property "Footprint" "bitaxe:SLC1175-271MEC_COC"
+		(property "Footprint" "bitana:SLC1175-271MEC_COC"
 			(at 160.02 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -5715,7 +5715,7 @@
 		)
 	)
 	(symbol
-		(lib_id "bitaxe:TPS546D24")
+		(lib_id "bitana:TPS546D24")
 		(at 121.92 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -5745,7 +5745,7 @@
 				)
 			)
 		)
-		(property "Footprint" "bitaxe:LQFN40-CLIP"
+		(property "Footprint" "bitana:LQFN40-CLIP"
 			(at 121.92 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6755,7 +6755,7 @@
 		)
 	)
 	(symbol
-		(lib_id "bitaxe:net-tie")
+		(lib_id "bitana:net-tie")
 		(at 120.65 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -6787,7 +6787,7 @@
 				)
 			)
 		)
-		(property "Footprint" "bitaxe:NetTie-0.25mm"
+		(property "Footprint" "bitana:NetTie-0.25mm"
 			(at 119.38 142.24 0)
 			(hide yes)
 			(show_name no)

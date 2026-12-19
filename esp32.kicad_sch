@@ -967,7 +967,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "bitaxe:ESP32-S3-WROOM-1"
+		(symbol "bitana:ESP32-S3-WROOM-1"
 			(pin_names
 				(offset 1.016)
 			)
@@ -1814,7 +1814,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "bitaxe:GT-TC029B-H025-L1N"
+		(symbol "bitana:GT-TC029B-H025-L1N"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1841,7 +1841,7 @@
 					)
 				)
 			)
-			(property "Footprint" "bitaxe:SW_CS1213AGF260_CRS"
+			(property "Footprint" "bitana:SW_CS1213AGF260_CRS"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1982,7 +1982,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "bitaxe:RT9080-33GJ5"
+		(symbol "bitana:RT9080-33GJ5"
 			(pin_names
 				(offset 0.254)
 			)
@@ -2170,7 +2170,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "bitaxe:TC2030-IDC-NL"
+		(symbol "bitana:TC2030-IDC-NL"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -2457,7 +2457,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "bitaxe:USB_C_Receptacle_USB2.0"
+		(symbol "bitana:USB_C_Receptacle_USB2.0"
 			(pin_names
 				(offset 1.016)
 			)
@@ -4519,7 +4519,7 @@
 		)
 	)
 	(symbol
-		(lib_id "bitaxe:GT-TC029B-H025-L1N")
+		(lib_id "bitana:GT-TC029B-H025-L1N")
 		(at 57.785 77.47 0)
 		(unit 1)
 		(body_style 1)
@@ -4551,7 +4551,7 @@
 				)
 			)
 		)
-		(property "Footprint" "bitaxe:SW_CS1213AGF260_CRS"
+		(property "Footprint" "bitana:SW_CS1213AGF260_CRS"
 			(at 57.785 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4622,7 +4622,7 @@
 		)
 	)
 	(symbol
-		(lib_id "bitaxe:RT9080-33GJ5")
+		(lib_id "bitana:RT9080-33GJ5")
 		(at 51.435 30.48 0)
 		(unit 1)
 		(body_style 1)
@@ -4653,7 +4653,7 @@
 				)
 			)
 		)
-		(property "Footprint" "bitaxe:RT9080-33GJ5"
+		(property "Footprint" "bitana:RT9080-33GJ5"
 			(at 100.965 12.7 0)
 			(hide yes)
 			(show_name no)
@@ -5074,7 +5074,7 @@
 		)
 	)
 	(symbol
-		(lib_id "bitaxe:TC2030-IDC-NL")
+		(lib_id "bitana:TC2030-IDC-NL")
 		(at 66.04 168.91 0)
 		(unit 1)
 		(body_style 1)
@@ -5105,7 +5105,7 @@
 				)
 			)
 		)
-		(property "Footprint" "bitaxe:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
+		(property "Footprint" "bitana:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
 			(at 64.77 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -5453,7 +5453,7 @@
 		)
 	)
 	(symbol
-		(lib_id "bitaxe:USB_C_Receptacle_USB2.0")
+		(lib_id "bitana:USB_C_Receptacle_USB2.0")
 		(at 238.125 69.215 0)
 		(mirror y)
 		(unit 1)
@@ -5486,7 +5486,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "bitaxe:USB_C_Receptacle_GCT_USB4105-xx-A"
+		(property "Footprint" "bitana:USB_C_Receptacle_GCT_USB4105-xx-A"
 			(at 234.315 69.215 0)
 			(hide yes)
 			(show_name no)
@@ -5931,7 +5931,7 @@
 		)
 	)
 	(symbol
-		(lib_id "bitaxe:ESP32-S3-WROOM-1")
+		(lib_id "bitana:ESP32-S3-WROOM-1")
 		(at 133.35 107.95 0)
 		(unit 1)
 		(body_style 1)
@@ -6149,7 +6149,7 @@
 		)
 	)
 	(symbol
-		(lib_id "bitaxe:GT-TC029B-H025-L1N")
+		(lib_id "bitana:GT-TC029B-H025-L1N")
 		(at 26.035 81.915 0)
 		(unit 1)
 		(body_style 1)
@@ -6181,7 +6181,7 @@
 				)
 			)
 		)
-		(property "Footprint" "bitaxe:SW_CS1213AGF260_CRS"
+		(property "Footprint" "bitana:SW_CS1213AGF260_CRS"
 			(at 26.035 89.535 0)
 			(hide yes)
 			(show_name no)

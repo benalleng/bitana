@@ -81,7 +81,7 @@ no board cutout is needed.
   * U14 Ag5405 + C72 470 µF polymer.
   * U15 LTV-357T opto for AT-DET.
   * Part references used: R26–R37, C54–C68, C70–C72, FB1, D3, J8, Y1, U13–U15 (no C69, D1 or D2).
-* New library items: `bitaxe:Ag5405` symbol, `bitaxe:Silvertel_Ag5400_SIL-10` footprint.
+* New library items: `bitana:Ag5405` symbol, `bitana:Silvertel_Ag5400_SIL-10` footprint.
 * ESP32 (U4) GPIO assignment (global labels; the no-connect flags were removed):
 
 | Signal | GPIO | Module pin |
@@ -334,7 +334,7 @@ CL21B103KCANNNC 10 nF 100 V (C71), BLM18PG121SN1D (FB1), RC0402FR-0712K4L 12.4k 
   silk + copper) is removed, pending a Bitana logo; bottom silk carries "Bitana rev 0.1" and "based on Bitaxe Gamma -
   CERN-OHL-S-2.0" in its place. Removing the copper logo also cleared the inherited B.Cu copper_sliver DRC item.
   ERC, DRC and parity are otherwise identical.
-* Bitana logo (2026-12-18): `bitaxe.pretty/Bitana_logo` (board-only, filled silk polygons, 26 × 4.55 mm) converted from
+* Bitana logo (2026-12-18): `bitana.pretty/Bitana_logo` (board-only, filled silk polygons, 26 × 4.55 mm) converted from
   `doc/logo/Bitana_text.svg`. It is on the **top** silk at (243.0, 39.0), rot 90, outside the heatsink envelope next to H2, with
   "rev 0.1" beside it at x 247.2. The old top "v0.1" (x 127.8) was removed so there is only one revision mark. The attribution
   line ("based on Bitaxe Gamma - CERN-OHL-S-2.0") stays on the bottom silk. No BOM or placement entry.
@@ -349,6 +349,8 @@ CL21B103KCANNNC 10 nF 100 V (C71), BLM18PG121SN1D (FB1), RC0402FR-0712K4L 12.4k 
     B.Cu stubs into the EN and IO0 nets.
   * D3 stays on B.Cu under pins 1–2: it is already at the pins (THT), and on F.Cu it would sit ~1.5 mm from the LED_LINK
     track, inside the 2 mm isolation gap.
+* Project libraries renamed (2026-12-18): `bitaxe.pretty` / `bitaxe.kicad_sym` / `bitaxe.kicad_wks` → `bitana.*`, library
+  nickname `bitaxe` → `bitana` in all footprint/symbol references, both lib tables and the project file.
 * Remaining DRC items: none are real problems.
   * Inherited from upstream `f04c421`: the T1 short/clearance (no-net copper rectangle across AGND/GND, a net tie),
     and the J5 footprint type mismatch. (The B.Cu copper sliver went away with the logo.)

@@ -6,4 +6,4 @@ Licensed CC BY-SA 4.0 by Uptime Lab. This file is an adapted version under the s
 https://creativecommons.org/licenses/by-sa/4.0/
 
 Changes: extracted the module solids and moved them so that pin 1 is at the origin, matching
-footprint bitaxe:Silvertel_Ag5400_SIL-10 (rotated 180 degrees about Z, translated). Geometry unchanged.
+footprint bitana:Silvertel_Ag5400_SIL-10 (rotated 180 degrees about Z, translated). Geometry unchanged.

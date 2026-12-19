@@ -643,7 +643,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "bitaxe:BM1370_mode1"
+		(symbol "bitana:BM1370_mode1"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1333,7 +1333,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "bitaxe:MCP1824"
+		(symbol "bitana:MCP1824"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1499,7 +1499,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "bitaxe:SN74AVC4T774"
+		(symbol "bitana:SN74AVC4T774"
 			(pin_names
 				(offset 1.016)
 			)
@@ -1891,7 +1891,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "bitaxe:oscillator"
+		(symbol "bitana:oscillator"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -6972,7 +6972,7 @@
 		)
 	)
 	(symbol
-		(lib_id "bitaxe:SN74AVC4T774")
+		(lib_id "bitana:SN74AVC4T774")
 		(at 214.63 38.1 0)
 		(unit 1)
 		(body_style 1)
@@ -7221,7 +7221,7 @@
 	)
 	(symbol
 		(lib_name "MCP1824_1")
-		(lib_id "bitaxe:MCP1824")
+		(lib_id "bitana:MCP1824")
 		(at 50.8 57.15 0)
 		(unit 1)
 		(body_style 1)
@@ -8110,7 +8110,7 @@
 		)
 	)
 	(symbol
-		(lib_id "bitaxe:BM1370_mode1")
+		(lib_id "bitana:BM1370_mode1")
 		(at 140.97 111.76 0)
 		(unit 1)
 		(body_style 1)
@@ -8142,7 +8142,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "bitaxe:BM1370"
+		(property "Footprint" "bitana:BM1370"
 			(at 157.48 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -8882,7 +8882,7 @@
 		)
 	)
 	(symbol
-		(lib_id "bitaxe:oscillator")
+		(lib_id "bitana:oscillator")
 		(at 41.91 171.45 0)
 		(unit 1)
 		(body_style 1)
@@ -8912,7 +8912,7 @@
 				)
 			)
 		)
-		(property "Footprint" "bitaxe:SMD3225-4P"
+		(property "Footprint" "bitana:SMD3225-4P"
 			(at 40.64 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9011,7 +9011,7 @@
 		)
 	)
 	(symbol
-		(lib_id "bitaxe:MCP1824")
+		(lib_id "bitana:MCP1824")
 		(at 49.53 30.48 0)
 		(unit 1)
 		(body_style 1)
