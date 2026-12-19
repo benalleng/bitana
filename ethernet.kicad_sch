@@ -10471,7 +10471,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMF58CA"
+		(property "Value" "SMAJ58CA"
 			(at 123.19 242.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10482,7 +10482,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 119.38 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -10493,7 +10493,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.littelfuse.com/products/overvoltage-protection/tvs-diodes/surface-mount/smf/smf58ca"
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diodes-smaj-datasheet?assetguid=13c2a823-03b8-4d1f-9ddc-9b44670aed9d"
 			(at 119.38 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -10504,7 +10504,7 @@
 				)
 			)
 		)
-		(property "DK" "18-SMF58CACT-ND"
+		(property "DK" "SMAJ58CALFCT-ND"
 			(at 119.38 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -10515,7 +10515,7 @@
 				)
 			)
 		)
-		(property "PARTNO" "SMF58CA"
+		(property "PARTNO" "SMAJ58CA"
 			(at 119.38 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -10526,7 +10526,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS 58V bidirectional 200W SOD-123FL (Littelfuse SMF58CA, 1.1mm max)"
+		(property "Description" "TVS 58V bidirectional 400W SMA/DO-214AC (Littelfuse SMAJ58CA; alt Diodes SMAJ58CA-13-F). Top side at U14 pins 4-6"
 			(at 119.38 241.3 0)
 			(hide yes)
 			(show_name no)

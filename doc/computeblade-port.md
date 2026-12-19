@@ -77,7 +77,7 @@ no board cutout is needed.
 * `ethernet.kicad_sch`:
   * U13 W5500, Y1 25 MHz.
   * J8 Abracon ARJP11A-MASA-B-A-EMU2 PoE magjack. Its internal bridges output V+ (pin 9) and V− (pin 10).
-  * D3 SMA6F58CA TVS (Vishay SlimSMA/DO-221AC, 1.0 mm max; was SMAJ58CA), C71 10 nF 100 V, C70 1 nF 2 kV (Bob-Smith/CGND to GND).
+  * D3 SMAJ58CA TVS (SMA, 400 W; top side at U14 pins 4–6), C71 10 nF 100 V, C70 1 nF 2 kV (Bob-Smith/CGND to GND).
   * U14 Ag5405 + C72 470 µF polymer.
   * U15 LTV-357T opto for AT-DET.
   * Part references used: R26–R37, C54–C68, C70–C72, FB1, D3, J8, Y1, U13–U15 (no C69, D1 or D2).
@@ -113,7 +113,7 @@ F.Cu (blade top), front = left. Backup before this step: `/tmp/opencode/arch/pre
 * U4 ESP32-S3-WROOM-1U-N16R8 (no PCB antenna; the U.FL is left empty and Wi-Fi must stay off). It is rotated 90° (x 69–90, bottom band).
 * J5 USB-C, SW1/SW2, J4, J3, J2 moved to x 90–120. H1 moved to (31, 37.5). Top fiducials: FID5 (38.5, 41.5), FID6 (150, 26), FID7/FID8 at the rear.
   The logo is on B.Cu at x 239, y 24.
-* D3, C71, R37 are on B.Cu under the Ag5405 input pins. U15 is on F.Cu at (38.35, 33.2) rot 180,
+* C71, R37 are on B.Cu under the Ag5405 input pins (D3 now on F.Cu, see "D3 back to SMAJ58CA"). U15 is on F.Cu at (38.35, 33.2) rot 180,
   between H1 and the Ag5405. It straddles the isolation boundary: pins 1/2 (primary) face the
   Ag5405 inputs, and pins 3/4 (secondary) face H1 (GND). The B-side test points and ESP32
   passives (TP5–TP11, C22, C24, C25, R16) were moved under the module body.
@@ -188,7 +188,7 @@ Measured from the BladeRunner 19" Mark IV STLs (`~/Documents/Coding/BladeRunner`
 Bottom side (B.Cu), budget 1.8 mm:
 
 * For the 2.0 mm wall gap:
-  * D3 → SMA6F58CA (1.0 mm). It can't go on top: its spot is under the Ag5405 keep-out.
+  * D3 → SMA6F58CA (1.0 mm). It can't go on top: its spot is under the Ag5405 keep-out. (Superseded: D3 is back on top as SMAJ58CA.)
   * U15 → moved to F.Cu.
   * C51 (47 µF 1210, CL32A476KOJNNNE, fan 5V bulk) → moved to F.Cu at (250.3, 61.0), next to
     J6, outside the heatsink envelope. It has vias to the In1 (5V) and In2 (GND) planes.
@@ -276,7 +276,7 @@ Fields `PARTNO` (MPN) and `DK` (DigiKey) are set in the schematic and on the foo
 |---|---|---|---|
 | U14 | Silvertel AG5405 | 5061-AG5405-ND | ~$16; 16-week factory lead time, in stock at DigiKey |
 | J8 | Abracon ARJP11A-MASA-B-A-EMU2 | ARJP11A-MASA-B-A-EMU2-ND | ~$9; LCSC C6125670 |
-| D3 | Littelfuse SMF58CA | 18-SMF58CACT-ND | Bidirectional 58 V, 200 W, SOD-123FL, 1.1 mm max (bottom side, 1.8 mm budget); LCSC C1851338. Chosen for availability over SlimSMA SMA6F58CA (no stock found). Half the surge rating of the SMAJ58CA |
+| D3 | Littelfuse SMAJ58CA | SMAJ58CALFCT-ND | Bidirectional 58 V, 400 W, SMA/DO-214AC, 2.1 mm, top side. Direct alternates: Diodes SMAJ58CA-13-F, Vishay SMAJ58CA-E3/61 |
 | U15 | Lite-On LTV-357T-B | 160-LTV-357T-BCT-ND | CTR bin B (130–260 %) for margin; needs about 0.33 mA into R37 (10k / 3.3 V) |
 | U13 | WIZnet W5500 | 1278-W5500CT-ND | DigiKey US stock was empty (restock expected Mar 2027); LCSC/Mouser carry it |
 | Y1 | Abracon ABM8-25.000MHZ-B2-T | 535-9140-1-ND | 25 MHz, 18 pF, ±20 ppm tol / ±50 ppm stab, −20…70 °C; LCSC C596899. Very common grade; total worst case is within Ethernet's ±50 ppm only when the load caps are matched |
@@ -347,10 +347,15 @@ CL21B103KCANNNC 10 nF 100 V (C71), BLM18PG121SN1D (FB1), RC0402FR-0712K4L 12.4k 
   * Rerouted: EN along y 34.8 (J5 / C72 gap); USB D+ above the C72 pads, then down the 3 mm channel between them; IO0 on
     B.Cu along y 42.1 under C72, via between D+ and D− at (103.1, 42.1), then F.Cu along y 44.3 to J2. Button links are short
     B.Cu stubs into the EN and IO0 nets.
-  * D3 stays on B.Cu under pins 1–2: it is already at the pins (THT), and on F.Cu it would sit ~1.5 mm from the LED_LINK
-    track, inside the 2 mm isolation gap.
+  * D3 initially stayed on B.Cu (superseded the same day, see "D3 back to SMAJ58CA").
 * Project libraries renamed (2026-12-18): `bitaxe.pretty` / `bitaxe.kicad_sym` / `bitaxe.kicad_wks` → `bitana.*`, library
   nickname `bitaxe` → `bitana` in all footprint/symbol references, both lib tables and the project file.
+* D3 back to SMAJ58CA (2026-12-18): with U14's real outline, the transformer side under pins 4–6 is open, so D3 is a
+  standard SMA SMAJ58CA again (400 W; the SOD-123FL SMF58CA was only for the 1.8 mm bottom limit). F.Cu at (58.5, 37.3), rot 90:
+  VIN+ top pad, VIN− bottom pad.
+  * VIN+: via on pin 1's B.Cu node (49.75, 34.1), then F.Cu 0.5 mm along y 34.1 (0.5 mm below POE_ATDET, 2.04 mm above LED_LINK).
+  * VIN−: via (56.6, 37.4) + B.Cu into the C71 VIN− run at x 53.2. Old bottom D3 stubs removed.
+  * ≥ 2 mm from LED_LINK and the 3V3 via (61.89, 39.64); the isolation DRC rule passes. C71 stays on B.Cu.
 * Remaining DRC items: none are real problems.
   * Inherited from upstream `f04c421`: the T1 short/clearance (no-net copper rectangle across AGND/GND, a net tie),
     and the J5 footprint type mismatch. (The B.Cu copper sliver went away with the logo.)

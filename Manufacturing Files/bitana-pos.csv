@@ -33,7 +33,6 @@ Ref,Val,Package,PosX,PosY,Rot,Side
 "C53","0.1uF","C_0402_1005Metric",235.597771,-45.127153,0.000000,bottom
 "C70","1nF 2kV","C_1206_3216Metric",28.845000,-45.995000,0.000000,bottom
 "C71","10nF 100V","C_0805_2012Metric",52.245000,-34.125000,0.000000,bottom
-"D3","SMF58CA","D_SOD-123F",46.545000,-34.895000,0.000000,bottom
 "FID1","Fiducial","Fiducial_1mm_Mask2mm",38.500000,-33.000000,-90.000000,bottom
 "FID2","Fiducial","Fiducial_1mm_Mask2mm",38.500000,-41.500000,-90.000000,bottom
 "FID3","Fiducial","Fiducial_1mm_Mask2mm",264.977771,-52.534653,-90.000000,bottom
@@ -126,6 +125,7 @@ Ref,Val,Package,PosX,PosY,Rot,Side
 "C67","6.8nF","C_0402_1005Metric",50.754999,-55.055000,0.000000,top
 "C68","22nF","C_0402_1005Metric",50.305000,-57.004999,90.000000,top
 "C72","470uF 10V polymer","CP_Elec_8x10.5",102.400000,-39.400000,0.000000,top
+"D3","SMAJ58CA","D_SMA",58.500000,-37.300000,90.000000,top
 "FB1","120R@100MHz","L_0603_1608Metric",59.574999,-57.324999,90.000000,top
 "FID5","Fiducial","Fiducial_1mm_Mask2mm",38.500000,-41.500000,90.000000,top
 "FID6","Fiducial","Fiducial_1mm_Mask2mm",150.000000,-26.000000,90.000000,top
