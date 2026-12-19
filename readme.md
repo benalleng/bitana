@@ -23,13 +23,13 @@ The upstream Bitaxe Gamma readme follows unchanged for reference.
 ```
 Open Source is Intrinsic to Bitcoin
 ```
-# The bitaxeGamma
-bitaxe is a fully open source Bitcoin ASIC miner aimed at decentralizing mining. bitaxeGamma is the 5th major revision of the bitaxe that now includes the BM1370 ASIC from the Antminer S21 Pro
+# The bitana
+bitaxe is a fully open source Bitcoin ASIC miner aimed at decentralizing mining. bitana is a modification to the bitaxGamma, the 5th major revision of the bitaxe that now includes the BM1370 ASIC from the Antminer S21 Pro
 
 ![bitaxeUltra assembled](doc/bitana_blade.png)
 
 ## Goals
-- **Easy**: Just plug it in and mine Bitcoin over WiFi. No external computer needed.
+- **Easy**: Just plug it in and mine Bitcoin over POE ethernet. No external computer needed.
 - **Practical**: low cost, low noise, low power, low maintenance. You can run this at home.
 - **ASIC Power**: High efficiency and hashrate, based on the latest and greatest Application Specific Integrated Circuits.
 - **Versatile**: Mine to any StratumV1 pool, Lottery mine, Solo mine, Or hack it to do whatever you want.
@@ -44,7 +44,7 @@ At the heart of the bitaxeGamma is a BM1370 Bitcoin mining ASIC from the Antmine
 - The BM1370 has a different footprint and pinout from the BM1368, BM1366, BM1397 and BM1387 in previous bitaxe.
 
 ## Current Status
-- BitaxeGamma 600 is working well and has been released!
+- BitaxeGamma 600 is working well and has been released! Hopefully the changes in the firmware to make this work with bitana are minimal
 - In addition to higher hashrate, the Gamma also uses more power. Please pay attemtion to hash frequency and voltage settings as it's much easier to overheat, especially when using the stock heatsink and fan.
 - BM1370 firmware support has been added to [esp-miner](https://github.com/skot/esp-miner)
 - Be sure to check the [HW issues](https://github.com/skot/bitaxe/issues) for known bugs, reworks and errata.
