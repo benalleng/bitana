@@ -1,0 +1,9 @@
+Silvertel_Ag5405.stpZ (gzip-compressed STEP)
+
+Source: the "Ag5400 (3)" component of the Uptime Lab Compute Blade v1.0 mk4 STEP model
+(models/blade/v1.0-mk4/v1.0_mk4_Basic.step, https://github.com/uptime-lab/computeblade).
+Licensed CC BY-SA 4.0 by Uptime Lab. This file is an adapted version under the same license:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Changes: extracted the module solids and moved them so that pin 1 is at the origin, matching
+footprint bitaxe:Silvertel_Ag5400_SIL-10 (rotated 180 degrees about Z, translated). Geometry unchanged.
