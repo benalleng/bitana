@@ -1,0 +1,5 @@
+.history/
+~*.lck
+*.kicad_prl
+bitaxeGTamma.kicad_pcb.bak/.broken
+bitaxe*
