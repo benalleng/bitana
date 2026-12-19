@@ -1,0 +1,10 @@
+(version 1)
+
+# PoE primary side must keep >= 2 mm from all secondary-side copper (GND, 5V, signals) on every
+# layer: IEEE 802.3 1500 Vrms isolation, Silvertel Ag5400 isolation barrier.
+# Primary nets: POE_VIN+/-, POE_ATDET, CGND (Bob-Smith/shield), Ag5405 pins 4-6 (IC, primary side).
+# Barrier parts rated for the isolation internally (J8 magjack, U15 opto, C70 2 kV cap) are
+# excluded pad-to-pad within the same footprint.
+(rule "PoE isolation barrier"
+	(condition "(A.NetName == '/Ethernet_PoE/POE_*' || A.NetName == '/Ethernet_PoE/CGND' || A.NetName == 'unconnected-(U14-IC-*') && !(B.NetName == '/Ethernet_PoE/POE_*' || B.NetName == '/Ethernet_PoE/CGND' || B.NetName == 'unconnected-(U14-IC-*') && !(A.memberOfFootprint('J8') && B.memberOfFootprint('J8')) && !(A.memberOfFootprint('U15') && B.memberOfFootprint('U15')) && !(A.memberOfFootprint('C70') && B.memberOfFootprint('C70'))")
+	(constraint clearance (min 2mm)))
