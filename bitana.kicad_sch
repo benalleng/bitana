@@ -690,7 +690,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "bitaxe:polarity"
+		(symbol "bitana:polarity"
 			(exclude_from_sim no)
 			(in_bom no)
 			(on_board yes)
@@ -716,7 +716,7 @@
 					)
 				)
 			)
-			(property "Footprint" "bitaxe:polarity"
+			(property "Footprint" "bitana:polarity"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)

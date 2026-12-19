@@ -600,7 +600,7 @@
   },
   "libraries": {
     "pinned_footprint_libs": [
-      "bitaxe"
+      "bitana"
     ],
     "pinned_symbol_libs": []
   },
@@ -985,7 +985,7 @@
       "model_mode": 0,
       "workbook_filename": ""
     },
-    "page_layout_descr_file": "bitaxe.kicad_wks",
+    "page_layout_descr_file": "bitana.kicad_wks",
     "plot_directory": "./",
     "reuse_designators": true,
     "space_save_all_events": true,

@@ -1,0 +1,184 @@
+(footprint "Silvertel_Ag5400_SIL-10"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Silvertel Ag5400-series PoE+ module, SIL-10, 2.54mm pitch, pins 1-6 / 7-10 with 30.48mm gap, 1.1mm holes. Body outline per Uptime Lab Compute Blade v1 mk4 placement (57.3 x 17.8mm, height 14.35mm)")
+	(tags "PoE Silvertel Ag5405 Ag5412 Ag5424")
+	(property "Reference" "REF**"
+		(at -1.27 -9.0 0)
+		(layer "F.SilkS")
+		(uuid "4841675b-94cc-414b-a179-a4e3d1306ae6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Ag5405"
+		(at 23.5 3.5 0)
+		(layer "F.Fab")
+		(uuid "fa825398-2800-4624-b512-e29844c8d11b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts (xy -5.11 -7.41) (xy 52.19 -7.41) (xy 52.19 1.7) (xy 47 1.7) (xy 47 10.35) (xy 19.9 10.35) (xy 19.9 1.7) (xy -5.11 1.7))
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_poly
+		(pts (xy -5.23 -7.53) (xy 52.31 -7.53) (xy 52.31 1.82) (xy 47.12 1.82) (xy 47.12 10.47) (xy 19.78 10.47) (xy 19.78 1.82) (xy -5.23 1.82))
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts (xy -5.61 -7.91) (xy 52.69 -7.91) (xy 52.69 2.2) (xy 47.5 2.2) (xy 47.5 10.85) (xy 19.4 10.85) (xy 19.4 2.2) (xy -5.61 2.2))
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(fp_text user "VIN side / isolation barrier keep-out between pins 6 and 7"
+		(at 23.5 -2.5 0)
+		(layer "Cmts.User")
+		(uuid "fd166228-983d-4fd5-b84a-4f07ed2d3b97")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 23.5 1.5 0)
+		(layer "F.Fab")
+		(uuid "2787522a-38cd-40c2-86a8-83c93c10b503")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_poly
+		(pts
+			(xy -3.4 -1.2) (xy -2.4 0) (xy -3.4 1.2)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "2cc75974-5f30-4ec4-b585-4c151243c232")
+	)
+	(pad "1" thru_hole roundrect
+		(at 0.00 0)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(roundrect_rratio 0.15)
+		(remove_unused_layers no)
+		(uuid "e9246acc-c3a1-4256-9938-5a5dc24def40")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 0)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5f1664b3-d844-4eeb-8045-440eae8719c3")
+	)
+	(pad "3" thru_hole circle
+		(at 5.08 0)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fa54a48f-c213-4816-a887-09827da940b3")
+	)
+	(pad "4" thru_hole circle
+		(at 7.62 0)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3349032d-bca7-4b86-8632-ac776203da42")
+	)
+	(pad "5" thru_hole circle
+		(at 10.16 0)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "13e231aa-c540-4c92-9f9d-08ceaeefd576")
+	)
+	(pad "6" thru_hole circle
+		(at 12.70 0)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "73e49a39-6f35-477e-bcbc-02f58f7cd10d")
+	)
+	(pad "7" thru_hole circle
+		(at 43.18 0)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "507fdd83-de71-45a9-83f1-f23bc1c8fe05")
+	)
+	(pad "8" thru_hole circle
+		(at 45.72 0)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b808d29e-3b40-4de1-990f-b84c37b72056")
+	)
+	(pad "9" thru_hole circle
+		(at 48.26 0)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "379c6524-515b-401a-8f15-08e15e36f49c")
+	)
+	(pad "10" thru_hole circle
+		(at 50.80 0)
+		(size 1.8 1.8)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b6fad946-9786-44cd-9c4c-e22b4dd861de")
+	)
+	(model "${KIPRJMOD}/3d/Silvertel_Ag5405.stpZ"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1707,7 +1707,7 @@
 			)
 		)
 	)
-	(footprint "bitaxe:NetTie-0.25mm"
+	(footprint "bitana:NetTie-0.25mm"
 		(layer "F.Cu")
 		(uuid "0c8bf4be-f1dd-4b5a-9097-8949355a0703")
 		(at 140.802771 52.212153 90)
@@ -4143,7 +4143,7 @@
 			)
 		)
 	)
-	(footprint "bitaxe:Bitana_logo"
+	(footprint "bitana:Bitana_logo"
 		(layer "F.Cu")
 		(uuid "28f3a6c6-55ca-45a1-8477-bc87e36dff0f")
 		(at 243 39 90)
@@ -7978,7 +7978,7 @@
 			)
 		)
 	)
-	(footprint "bitaxe:USB_C_Receptacle_GCT_USB4105-xx-A"
+	(footprint "bitana:USB_C_Receptacle_GCT_USB4105-xx-A"
 		(layer "F.Cu")
 		(uuid "5f5c86f5-95cd-4905-bd18-164d92426b99")
 		(at 109.875 29.3 180)
@@ -9536,7 +9536,7 @@
 			)
 		)
 	)
-	(footprint "bitaxe:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
+	(footprint "bitana:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
 		(layer "F.Cu")
 		(uuid "6b29b1c4-d6a8-412a-b991-673d7c15d105")
 		(at 117.295 46.345 90)
@@ -10578,7 +10578,7 @@
 			)
 		)
 	)
-	(footprint "bitaxe:BM1370"
+	(footprint "bitana:BM1370"
 		(layer "F.Cu")
 		(uuid "71d0059b-f655-46b2-a226-3360338164cd")
 		(at 191.063771 44.620215 90)
@@ -14349,7 +14349,7 @@
 			)
 		)
 	)
-	(footprint "bitaxe:SLC1175-271MEC_COC"
+	(footprint "bitana:SLC1175-271MEC_COC"
 		(layer "F.Cu")
 		(uuid "acf4722b-154d-42eb-b02e-4ae1e5f57bcc")
 		(at 148.207771 42.767153 90)
@@ -16244,7 +16244,7 @@
 			)
 		)
 	)
-	(footprint "bitaxe:SW_CS1213AGF260_CRS"
+	(footprint "bitana:SW_CS1213AGF260_CRS"
 		(layer "F.Cu")
 		(uuid "bcaa3794-29be-47af-a7a8-080ef6bd562d")
 		(at 117.4 33 -90)
@@ -17198,7 +17198,7 @@
 			)
 		)
 	)
-	(footprint "bitaxe:Silvertel_Ag5400_SIL-10"
+	(footprint "bitana:Silvertel_Ag5400_SIL-10"
 		(layer "F.Cu")
 		(uuid "d2ef57bd-1e8b-4f67-b874-8144e9900a43")
 		(at 48.5 31.5)
@@ -17453,7 +17453,7 @@
 			)
 		)
 	)
-	(footprint "bitaxe:LQFN40-CLIP"
+	(footprint "bitana:LQFN40-CLIP"
 		(layer "F.Cu")
 		(uuid "d35726a8-f7b8-48be-af96-7ce55d964a36")
 		(at 140.542771 49.457153 180)
@@ -20707,7 +20707,7 @@
 			)
 		)
 	)
-	(footprint "bitaxe:SW_CS1213AGF260_CRS"
+	(footprint "bitana:SW_CS1213AGF260_CRS"
 		(layer "F.Cu")
 		(uuid "e77f2283-5849-43ad-aad6-14f85aaaee1d")
 		(at 121.4 33 -90)
@@ -27394,7 +27394,7 @@
 			)
 		)
 	)
-	(footprint "bitaxe:SMD3225-4P"
+	(footprint "bitana:SMD3225-4P"
 		(layer "B.Cu")
 		(uuid "43d231be-1923-4934-8aa2-32ab17d1e31f")
 		(at 199.737771 53.739653 180)
@@ -39450,7 +39450,7 @@
 			)
 		)
 	)
-	(footprint "bitaxe:RT9080-33GJ5"
+	(footprint "bitana:RT9080-33GJ5"
 		(layer "B.Cu")
 		(uuid "fcbb92a4-8289-4b59-898e-b1302c923f5e")
 		(at 126.332771 58.990153 -90)
