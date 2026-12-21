@@ -1226,15 +1226,26 @@
 		)
 		(uuid "fb150e19-1ef3-4ea1-8a17-ed02fd7c8667")
 	)
-	(label "VDD"
-		(at 166.37 83.82 0)
+	(global_label "VDD_SENSE"
+		(shape bidirectional)
+		(at 166.37 83.82 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right)
 		)
-		(uuid "28f0b9d1-0424-417d-841e-45c0f4485235")
+		(uuid "a072bbaf-8e51-4d0c-b90f-e3394d8dee87")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 166.37 83.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(label "3V3"
 		(at 104.14 82.55 0)
@@ -3351,7 +3362,7 @@
 				(justify left)
 			)
 		)
-		(pin "VDD" input
+		(pin "VDD_SENSE" input
 			(at 175.26 83.82 180)
 			(uuid "62229c31-0a19-4517-a39d-91313c1f1447")
 			(effects

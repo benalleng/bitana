@@ -7806,7 +7806,7 @@
 				)
 			)
 		)
-		(property "DK" "535-9140-1-ND"
+		(property "DK" "535-10275-1-ND"
 			(at 50.8 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -7817,7 +7817,7 @@
 				)
 			)
 		)
-		(property "PARTNO" "ABM8-25.000MHZ-B2-T"
+		(property "PARTNO" "ABM8G-25.000MHZ-18-D2Y-T"
 			(at 50.8 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -7828,7 +7828,7 @@
 				)
 			)
 		)
-		(property "Description" "25MHz crystal, 18pF load, +/-20ppm tol, +/-50ppm stab, -20..70C"
+		(property "Description" "25MHz crystal, 18pF load, +/-20ppm tol, +/-30ppm stab, -40..85C (LCSC C2939753)"
 			(at 50.8 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -10366,7 +10366,7 @@
 		)
 		(uuid "2e85fa61-a175-4094-9869-1ffae06bcb86")
 	)
-	(label "POE_VIN+"
+	(label "POE_VIN_J+"
 		(at 322.58 121.92 180)
 		(effects
 			(font
@@ -10376,7 +10376,7 @@
 		)
 		(uuid "4af3d739-8540-449f-8fb0-1cccdcb55f6e")
 	)
-	(label "POE_VIN-"
+	(label "POE_VIN_J-"
 		(at 322.58 124.46 180)
 		(effects
 			(font
@@ -11865,6 +11865,734 @@
 			(justify left top)
 		)
 		(uuid "c8b15b9d-fcc5-49ac-8b89-e30435c5d99c")
+	)
+	(symbol
+		(lib_id "Device:FerriteBead_Small")
+		(at 241.3 241.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fa833d07-e2c9-4deb-b693-2d97936e4e0c")
+		(property "Reference" "FB2"
+			(at 243.84 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0R"
+			(at 243.84 242.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 241.3 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DK" "311-0.0ARCT-ND"
+			(at 241.3 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "RC0805JR-070RL"
+			(at 241.3 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "PoE input EMC position (Silvertel Ag5400 Fig.13). Fit 0R, or TDK MPZ2012S102ATD25 (1k@100MHz, 1.5A, 0805) if EMC needs it"
+			(at 241.3 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9aea23c0-4dc9-423b-a7b4-7ca0b6d08084")
+		)
+		(pin "2"
+			(uuid "1a3d707b-436b-40d1-9297-9d46253ac7d7")
+		)
+		(instances
+			(project "bitana"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/5dfcb127-b06f-42c5-9006-d6f72833bfe5"
+					(reference "FB2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "POE_VIN_J+"
+		(at 241.3 238.76 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f58de57a-5894-41a5-adf6-09e9dd34da8a")
+	)
+	(label "POE_VIN+"
+		(at 241.3 243.84 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d98b2dd7-1504-463b-b145-00834e9d94a5")
+	)
+	(symbol
+		(lib_id "Device:FerriteBead_Small")
+		(at 254 241.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b2850703-1510-4c39-99bb-7b0c1c3b3a46")
+		(property "Reference" "FB3"
+			(at 256.54 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0R"
+			(at 256.54 242.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 254 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DK" "311-0.0ARCT-ND"
+			(at 254 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "RC0805JR-070RL"
+			(at 254 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "PoE input EMC position (Silvertel Ag5400 Fig.13). Fit 0R, or TDK MPZ2012S102ATD25 (1k@100MHz, 1.5A, 0805) if EMC needs it"
+			(at 254 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b0df37a-290c-4e6a-9adf-3d2871df29ba")
+		)
+		(pin "2"
+			(uuid "aba469b0-385a-4353-b8b8-0b59d08831ea")
+		)
+		(instances
+			(project "bitana"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/5dfcb127-b06f-42c5-9006-d6f72833bfe5"
+					(reference "FB3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "POE_VIN_J-"
+		(at 254.0 238.76 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "464b67b9-26f1-45f1-8c31-07843ed58308")
+	)
+	(label "POE_VIN-"
+		(at 254.0 243.84 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dee21b74-3278-446c-911f-8e0011135be8")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 269.24 241.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "6ea6d74e-1fb3-4e7f-8a59-5bfdfd458c80")
+		(property "Reference" "C73"
+			(at 271.78 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7nF 2kV"
+			(at 271.78 242.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1812_4532Metric"
+			(at 269.24 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DK" ""
+			(at 269.24 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "C1812C472KGRACTU"
+			(at 269.24 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "PoE isolation-barrier Y-cap position (Silvertel Ag5400 Fig.13), KEMET 4.7nF 2kV X7R 1812. DNP unless EMC testing needs it"
+			(at 269.24 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fc0bee28-3ca5-4368-beaf-ffdc7d11bedd")
+		)
+		(pin "2"
+			(uuid "39aad3fa-ac94-4e14-8694-489e80e7b33b")
+		)
+		(instances
+			(project "bitana"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/5dfcb127-b06f-42c5-9006-d6f72833bfe5"
+					(reference "C73")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(hierarchical_label "5V"
+		(shape output)
+		(at 269.24 237.49 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "219e2a05-8d8c-4061-9345-2f74ec9c6c41")
+	)
+	(label "POE_VIN+"
+		(at 269.24 245.11 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1de627ae-9ec2-4af5-93bd-ef4045884c0c")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 281.94 241.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "d0bd32c1-0003-4266-b780-13ad1ea4c79f")
+		(property "Reference" "C74"
+			(at 284.48 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7nF 2kV"
+			(at 284.48 242.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1812_4532Metric"
+			(at 281.94 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 281.94 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DK" ""
+			(at 281.94 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTNO" "C1812C472KGRACTU"
+			(at 281.94 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "PoE isolation-barrier Y-cap position (Silvertel Ag5400 Fig.13), KEMET 4.7nF 2kV X7R 1812. DNP unless EMC testing needs it"
+			(at 281.94 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "28a05fab-98d9-409e-a0a0-472e0bbfa794")
+		)
+		(pin "2"
+			(uuid "7a5ad0ec-441d-4b24-9f63-9619b48c57b6")
+		)
+		(instances
+			(project "bitana"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/5dfcb127-b06f-42c5-9006-d6f72833bfe5"
+					(reference "C74")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "POE_VIN-"
+		(at 281.94 237.49 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d2e36e4-20c1-4543-957c-b4f99a631b2f")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 281.94 245.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "760ada0a-d444-45cd-ac60-aa1c8c5ca9b5")
+		(property "Reference" "#PWR0027"
+			(at 281.94 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 281.94 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 281.94 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 281.94 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 281.94 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f393feb6-1848-4228-989a-62724794d5b5")
+		)
+		(instances
+			(project "bitana"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/5dfcb127-b06f-42c5-9006-d6f72833bfe5"
+					(reference "#PWR0027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 241.3 243.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "82a17b62-5c79-4be9-a495-c9993e045881")
+		(property "Reference" "#FLG0026"
+			(at 241.3 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 241.3 240.03 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "97bbdb91-4244-49ac-b576-9c701c6a5151")
+		)
+		(instances
+			(project "bitana"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/5dfcb127-b06f-42c5-9006-d6f72833bfe5"
+					(reference "#FLG0026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 254 243.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "68d6d230-4f05-41b6-8ea2-2c3aca9cae04")
+		(property "Reference" "#FLG0027"
+			(at 254 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 254 240.03 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 254 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 254 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "78801b06-fcf7-4c0b-a8a9-d001e9808ce9")
+		)
+		(instances
+			(project "bitana"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/5dfcb127-b06f-42c5-9006-d6f72833bfe5"
+					(reference "#FLG0027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "PoE EMC provisions (Silvertel Ag5400 Fig.13): FB2/FB3 in series with V+/V- from J8 (0R or MPZ2012S102A),\nC73/C74 4.7nF 2kV Y-caps across the isolation barrier (DNP by default)."
+		(exclude_from_sim no)
+		(at 236.22 254 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "45955e65-915f-4760-9405-a332591d1d80")
 	)
 	(embedded_fonts no)
 )

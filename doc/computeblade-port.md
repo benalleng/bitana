@@ -80,7 +80,7 @@ no board cutout is needed.
   * D3 SMAJ58CA TVS (SMA, 400 W; top side at U14 pins 4–6), C71 10 nF 100 V, C70 1 nF 2 kV (Bob-Smith/CGND to GND).
   * U14 Ag5405 + C72 470 µF polymer.
   * U15 LTV-357T opto for AT-DET.
-  * Part references used: R26–R37, C54–C68, C70–C72, FB1, D3, J8, Y1, U13–U15 (no C69, D1 or D2).
+  * Part references used: R26–R37, C54–C68, C70–C74, FB1–FB3, D3, J8, Y1, U13–U15 (no C69, D1 or D2).
 * New library items: `bitana:Ag5405` symbol, `bitana:Silvertel_Ag5400_SIL-10` footprint.
 * ESP32 (U4) GPIO assignment (global labels; the no-connect flags were removed):
 
@@ -279,10 +279,12 @@ Fields `PARTNO` (MPN) and `DK` (DigiKey) are set in the schematic and on the foo
 | D3 | Littelfuse SMAJ58CA | SMAJ58CALFCT-ND | Bidirectional 58 V, 400 W, SMA/DO-214AC, 2.1 mm, top side. Direct alternates: Diodes SMAJ58CA-13-F, Vishay SMAJ58CA-E3/61 |
 | U15 | Lite-On LTV-357T-B | 160-LTV-357T-BCT-ND | CTR bin B (130–260 %) for margin; needs about 0.33 mA into R37 (10k / 3.3 V) |
 | U13 | WIZnet W5500 | 1278-W5500CT-ND | DigiKey US stock was empty (restock expected Mar 2027); LCSC/Mouser carry it |
-| Y1 | Abracon ABM8-25.000MHZ-B2-T | 535-9140-1-ND | 25 MHz, 18 pF, ±20 ppm tol / ±50 ppm stab, −20…70 °C; LCSC C596899. Very common grade; total worst case is within Ethernet's ±50 ppm only when the load caps are matched |
+| Y1 | Abracon ABM8G-25.000MHZ-18-D2Y-T | 535-10275-1-ND | 25 MHz, 18 pF, ±20 ppm tol / ±30 ppm stab, −40…85 °C, 3225, ESR 60 Ω; LCSC C2939753. Replaced ABM8-25.000MHZ-B2-T (±50 ppm, −20…70 °C) on 2026-12-21 so tolerance + stability stays inside Ethernet's ±50 ppm without relying on matched load caps. ABM8-25.000MHZ-D1G-T (±10/±15 ppm) is tighter but not stocked at DigiKey |
 | C63, C64 | Murata GRM1555C1H270JA01D | 490-5869-1-ND | 27 pF C0G 0402 (was 18 pF): 27/2 + ~4.5 pF stray ≈ 18 pF CL |
 | C70 | Yageo CC1206KKX7RDBB102 | 311-1487-1-ND | 1 nF 2 kV X7R 1206, 1.25 ± 0.2 mm (fits 1.8 mm bottom budget); LCSC C23631 |
 | C72 | Chemi-Con APXJ100ARA471MH70G | 565-APXJ100ARA471MH70GCT-ND | 470 µF 10 V polymer, 8 mm dia, 7 mm tall, 15 mΩ, fits the CP_Elec_8x10.5 land. LCSC alternative: Honor Elec HV1A477M0810PZ (C5246517) |
+| FB2, FB3 | Yageo RC0805JR-070RL (fitted) | 311-0.0ARCT-ND | PoE input EMC positions in series with V+/V− from J8 (Silvertel Ag5400 Fig. 13), 0805 on F.Cu. Fit 0 Ω by default; for EMC fit TDK MPZ2012S102ATD25 (1 kΩ @ 100 MHz, 1.5 A, 0805) |
+| C73, C74 | KEMET C1812C472KGRACTU (DNP) | not set | 4.7 nF 2 kV X7R 1812 Y-cap positions across the isolation barrier (Fig. 13 C2/C3): C73 V+ → 5V, C74 V− → GND. DNP by default; 2.7 mm pad gap keeps the 2 mm isolation rule. DigiKey number still to confirm |
 
 Passives on the Ethernet sheet reuse the project's existing parts where the value already exists: CL05A104KO5NNNC 0.1 µF, CL21A106KOQNNNE 10 µF,
 GRM155R61A475MEAAD 4.7 µF, Yageo RC0402 resistors. New ones: CL05B103KB5NNNC 10 nF, CL05B682KB5NNNC 6.8 nF, CL05B223KB5NNNC 22 nF,
@@ -371,3 +373,87 @@ CL21B103KCANNNC 10 nF 100 V (C71), BLM18PG121SN1D (FB1), RC0402FR-0712K4L 12.4k 
    PoE zone. Redraw the inner-plane zones to the new outline (0.5 mm edge clearance). Route.
 3. Heatsink selection (≤ 14.3 mm).
 4. Firmware: W5500 netif in ESP-Miner, plus a PoE power cap.
+
+## Review fixes (2026-12-21)
+
+* TPS546 power-stage top pours restored (upstream Gamma had them; the block-route restore dropped them):
+  * Zone "PWR GND top" (F.Cu, prio 0, solid pad connections) joins U2 PGND pins 13–20, the input-cap grounds
+    (C2–C4, C6/C7/C9) and output-cap grounds (C14–C20) directly on top copper. The 11 previously
+    orphaned GND stitching vias (row at y≈31.1, around U2) now land in it.
+  * Zone "PWR 5V top" (F.Cu, prio 2) joins C2–C4/C6/C7/C9 5V pads to U2 PVIN pins 21–25.
+  * SDA moved off F.Cu where it crossed between U2 and C14–C16 and ran beside the SW node at x 150: via at
+    (135.0, 41.92) → B.Cu y 36.3 → x 153.5 → via at (153.5, 52.05) onto the existing F.Cu run.
+* Zone "ASIC GND bottom" (B.Cu, x 182.9–211, y 33–55) under U8: ties the pad-32 vias and the bottom decoupling
+  grounds together. C37–C40/C43 sit inside the B.Cu VDD bridge with 0.4 mm pad gaps and keep their single
+  GND via each; moving them would be needed to bring them into the pour.
+* Board Setup copper-to-edge clearance 0 → 0.3 mm (it was hiding In1/In2 plane copper at the USB-C notch edge and the
+  B.Cu GND zone at the top edge). Removed the GND via at (133.87, 23.58), 0.065 mm from the edge. Zones refilled
+  with kicad-cli.
+* DRC after: only the known T1 net-tie, J5 footprint type, J8 pin-8 parity, the 3V3 stub at (65.79, 39.54) and
+  7 single-layer vias (3V3 ×3, W_XI, W_XO, LED_LINK, IO0). 0 unconnected; PoE isolation rule passes.
+* Still open from the review: USB-C CC 5.1k, stud grounding. (Crystal routing, EMC footprints, VDD sense and the
+  inner-layer swap: see below.)
+
+### W5500 crystal re-layout (2026-12-21)
+
+* Y1 rotated 90° and moved to (71.2, 50.24) so its pads face U13 pins 30/31. XO (pin 31) runs straight into pad 3;
+  XI (pin 30) runs between the two pad rows into pad 1 and on to R29. All XI/XO copper is on F.Cu, about 2.5 mm long, no vias
+  (the old route used 4 vias and B.Cu). C64 (XO) sits directly above pad 3; C63 (XI) is right of pad 1; R29 (1 MΩ,
+  kept per W5500 datasheet Fig. 3) bridges XI/XO at (74.0, 49.55).
+* Grounds: Y1 pad 4 ties to U13 pin 29 (GND) with a short F.Cu track between XI and the pin-28 3V3 run (acts as a guard),
+  plus one In2 via. Y1 pad 2, C63 and C64 each have their own GND via. Vias are placed clear of the ETH_CS/MISO/MOSI/SCLK
+  B.Cu runs under the crystal.
+* Y1 part changed to ABM8G-25.000MHZ-18-D2Y-T (see BOM). C63/C64 stay at 27 pF.
+
+### PoE EMC provisions (2026-12-21)
+
+Follows Silvertel Ag5400 datasheet Fig. 13. The J8 side of the PoE input is now nets `POE_VIN_J+`/`POE_VIN_J-`
+(J8 pins 9/10); the module side keeps `POE_VIN+`/`POE_VIN-`.
+
+* FB2/FB3 (0805, F.Cu, right of the J8 body at (51.0, 61.0)/(51.0, 63.2)): J8 pin 9 reaches FB2 over the existing F.Cu hop;
+  pin 10 now reaches FB3 on F.Cu. The ferrite outputs return to the B.Cu primary corridor through vias at
+  (52.4, 59.9) and (53.0, 63.2). These are ≥2 mm from C68/ETH_RCT and the other secondary copper; the corridor itself is unchanged.
+  Fitted with 0 Ω; swap to MPZ2012S102ATD25 if EMC testing needs it.
+* C74 (V− → GND, 1812, DNP) is next to FB3 at (56.65, 63.2). Its GND pad goes to an In2 GND via at (60.3, 63.2), outside the primary area.
+* C73 (V+ → 5V, 1812, DNP) is under U15 at (39.8, 37.35). It taps the V+ F.Cu run at x 43.23, and its 5V pad goes to a via at
+  (37.75, 39.75). To make room, the 3V3 F.Cu track at x 36.9 moved to x 36.6 (its via is now at (36.6, 42.49)).
+* Deviation from Fig. 13: D3 (TVS) and C71 stay on the module side of the ferrites, not the bridge side. With 0 Ω fitted
+  this is the same circuit. With real ferrites, the TVS still clamps right at the module input.
+* Corridor vias were tried first and rejected: on F.Cu the corridor is full of secondary ETH traces, so any primary via there breaks
+  the 2 mm rule.
+* PWR_FLAGs added on POE_VIN+/− (module side) because the ferrites now sit between J8's power pins and U14.
+
+DRC after items 6 and 7 (refill + schematic parity): the known T1 net-tie, J5 footprint type, J8 pin-8 parity and the
+3V3 stub at (65.79, 39.54) remain, plus 5 dangling vias (the W_XI/W_XO ones are gone). 0 unconnected; PoE isolation rule
+and the per-layer 2 mm checker pass. ERC is unchanged from baseline (113, none new). Manufacturing Files are stale.
+
+### Inner-layer roles swapped and VDD Kelvin sense (2026-12-21)
+
+* **In1 = GND, In2 = 5V** (was In1 = 5V, In2 = GND). Stackup is F.Cu / 0.21 mm / In1 / 1.065 mm / In2 / 0.21 mm / B.Cu, so
+  F.Cu (almost every part and signal) now sits 0.21 mm over solid GND, as on the upstream Gamma. This adds a second
+  close return layer for the 15–20 A core loop and puts USB, Ethernet and the W5500 crystal over GND. The "3V3A island" moved
+  from In1 to In2 (inside the 5V plane), so In1 is unbroken GND under the W5500. The PoE no-plane rule areas already
+  cover In1 and In2 and are unchanged. B.Cu signals now reference the 5V plane; they are slow (SPI, I²C, LED), with one short
+  ETH_TXP jog.
+* **VDD remote sense moved from the regulator to the ASIC.** VOSNS (via R14) and GOSNS (via R13) now run as a 0.2/0.25 mm
+  pair on In2, about 54 mm, from the R14/R13 vias at (139.11, 58.54)/(140.79, 57.91) to U8. The pair splits around one SCL via at
+  (143.56, 54.4), enclosing about 1 mm². The old B.Cu run to the regulator-side tap (143.95, 43.3) and its via were removed.
+* **Sense nets and net-ties.** The sense nodes are separate nets, so the planes and pours cannot merge into them anywhere:
+  `VDD_SENSE` (R14 pin 1, R38, T2, ESP32 U4 pin 38) and `/Power/GND_SENSE` (R13 pin 2, R39, T3). They join VDD/GND only at the ASIC,
+  through net-ties (NetTie-2_SMD_Pad0.5mm):
+  * T2 (187.19, 47.0): its VDD pad sits on U8 pad 31's left edge; its sense pad drops through a via at (185.9, 47.0) onto the In2 trace.
+  * T3 (195.0, 44.62): its GND pad sits on U8 pad 32's right edge; its sense via is at (196.3, 44.62).
+  The ESP32 sheet's `VDD` hierarchical pin and label are renamed `VDD_SENSE` (global label), so the IO2 ADC reads VDD at the ASIC.
+* **Open-sense fallback.** R38 and R39 are 100 Ω (RC0402FR-07100RL, 311-100LRCT-ND). They tie the sense nets to local VDD/GND at the regulator.
+  Normally the low-resistance Kelvin path dominates (about 0.3 Ω against 100 Ω, so roughly 0.1 mV of error). If a sense trace or
+  via opens, U2 keeps regulating at the local point (about 35 mV low at the ASIC) instead of running VDD toward 5V.
+  Upstream did not need these: it sensed a few mm from the regulator, so there was no long sense line to fail.
+  * R38 (B.Cu, 145.2, 42.9): VDD_SENSE comes back on the old B.Cu path from the R14 node. Its VDD side goes through a via at
+    (146.5, 42.9) into the F.Cu output-cap/L1 VDD pour. It is on the bottom because there is no top-side room between C14–C16, L1 and the SW pour.
+  * R39 (B.Cu, 142.75, 60.72): fed from an In2 branch of GND_SENSE via (142.75, 59.55); GND via at (142.75, 61.9) into In1.
+* The earlier In1 keepout around the R13 via was removed; GND_SENSE being its own net makes it unnecessary.
+* The sense pair cuts a long thin slot in the In2 5V plane (x 139–190). The plane stays one piece and carries only
+  the small U5/U6/fan load east of U2.
+* DRC after: unchanged set (T1 net-tie, J5 type, J8 pin-8 parity, 3V3 stub, 5 dangling vias). 0 unconnected; PoE isolation
+  checks pass. ERC 116: the 113 baseline plus T2/T3 repeating T1's two known warnings (`bitana:net-tie` not in the library,
+  bidirectional pin on the GND PWR_FLAG net).

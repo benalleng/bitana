@@ -4299,7 +4299,7 @@
 		)
 		(uuid "d3da21ff-9706-496d-9c04-36c7b82680a5")
 	)
-	(hierarchical_label "VDD"
+	(hierarchical_label "VDD_SENSE"
 		(shape input)
 		(at 66.04 87.63 180)
 		(effects
