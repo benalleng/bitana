@@ -24,9 +24,9 @@ The upstream Bitaxe Gamma readme follows unchanged for reference.
 Open Source is Intrinsic to Bitcoin
 ```
 # The bitana
-bitaxe is a fully open source Bitcoin ASIC miner aimed at decentralizing mining. bitana is a modification to the bitaxGamma, the 5th major revision of the bitaxe that now includes the BM1370 ASIC from the Antminer S21 Pro
+bitana is a modification to the bitaxe, a fully open source Bitcoin ASIC miner aimed at decentralizing mining. This is based specifically on the bitaxeGamma, the 5th major revision of the bitaxe that now includes the BM1370 ASIC from the Antminer S21 Pro
 
-![bitaxeUltra assembled](doc/bitana_blade.png)
+![bitana assembled](doc/bitana_blade.png)
 
 ## Goals
 - **Easy**: Just plug it in and mine Bitcoin over POE ethernet. No external computer needed.
@@ -62,25 +62,21 @@ This repo contains all of the design files for the PCB. [KiCAD](https://www.kica
 There are a few other hardware components that are needed for a complete bitaxe.
 
 - **Heatsink**
-	- [40x40mm heatsink and 5V fan](https://www.aliexpress.com/item/2251832861666365.html) from a random AliExpress seller. The fans are crap, but the heatsinks are good.  
+	- This must be a custom heatsink to fit inside of the computeblade node space
 - **Fan**
 	- You **must** have active cooling on the bitaxe. The heatsink alone is not enough.
-	- The Bitaxe has a connector for a 4pin, 5V PWM fan. 40mm square, 20mm thick fans work nicely with the suggested heatsink. Make sure to get a 5V fan! 12V spin, but slowly overheating your Bitaxe..
-	- Upgrade your fan with the [Noctua NF-A4x10](https://noctua.at/en/nf-a4x10-5v-pwm) 5V 4-Pin fan for a much more pleasant experience.
+	- The Bitana has a connector for a 4pin, 5V PWM fan. 40mm square, 20mm thick fans work nicely with the suggested heatsink. Make sure to get a 5V fan! 12V spin, but slowly overheating your Bitaxe..
+	- The power draw of the bitana means that only one node can fit per sqaure 43mmx43mm space instead of the normal 2 nodes. This means that the bitana will attach to input 1 on the fan unit. https://docs.computeblade.com/fan-unit
 - **Thermal compound**
 	- Use a good quality thermal compound between the heatsink and ASIC. [Thermal Grizzly Kryonaut](https://www.amazon.com/Thermal-Grizzly-Kryonaut-Grease-Paste/dp/B011F7W3LU) has been known to work well.  
-- **Display**
-	- Supports 0.91" SSD1306-based I2C OLED Module. [Example Amazon seller](https://www.amazon.com/gp/product/B08ZY4YBHL). Make sure to get the male pins to interface with the Bitaxe PCB. 
 - **Power Supply**
-	- **5V DC Only!** Anything else will damage the Bitaxe. Be careful and double-check your power supply is 5V. Many other voltage power supplies use the same connector.
-	- The power supply needs to supply in excess of 4A (20W) and not drop below 5V. Often times you have to use a power supply rated for 25-30W to get this!
- 		- The [Meanwell GST60A05-P1J](https://www.digikey.com/en/products/detail/mean-well-usa-inc/GST60A05-P1J/7703709) at 30 Watts is the cadillac of 5V PSUs and is working well with the Gamma.  
-	- The bitaxe uses a 5.5x2.1mm, center-positive barrel jack. 5.5x2.5mm plugs have been known to work.
+	- This is powered with POE+ up to 30W so no overclocking is possible. In the future we might explore POE++ for higher power draw but we will need to consider more cooling potential in that case.
 - **Stand**
-	- The PCB has corner mounting holes. You're going to want a stand to mount your Bitaxe. Many excellent 3D printed designs are available.
+	- The node will fit in the bladerunner as a standard 2 node space https://docs.computeblade.com/bladerunner
 
 ## Firmware
 - The [ESP-Miner](https://github.com/skot/ESP-Miner) has initial support for the BM1370 ASIC. Improvements are ongoing.
+- To support POE and ethernet we will need to make a fork of this repo to get this working.
 
 
 
@@ -92,3 +88,4 @@ There are a few other hardware components that are needed for a complete bitaxe.
 - [Open Source Miners United](discord.gg/osmu) Discord chat
 - [building.md](building.md) for PCB ordering tips
 - [assembly.md](assembly.md) for assembly tips
+- [computeblade docs](https://docs.computeblade.com/) Housing and reference material
