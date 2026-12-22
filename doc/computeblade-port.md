@@ -457,3 +457,25 @@ and the per-layer 2 mm checker pass. ERC is unchanged from baseline (113, none n
 * DRC after: unchanged set (T1 net-tie, J5 type, J8 pin-8 parity, 3V3 stub, 5 dangling vias). 0 unconnected; PoE isolation
   checks pass. ERC 116: the 113 baseline plus T2/T3 repeating T1's two known warnings (`bitana:net-tie` not in the library,
   bidirectional pin on the GND PWR_FLAG net).
+
+### J6 fan-unit connector pin order and 3D model (2026-12-22)
+
+* J6's pad rows had been mirrored by hand (pads 3/4 at local y −2.54 instead of the library's +2.54) since the initial
+  commit. This put the generic 3D model 2.54 mm off its holes, and it mirrored the pinout relative to the Compute Blade.
+* Fixed: pads 1↔3 and 2↔4 swapped back, so the hole positions now match the library pattern. The model offset is y +2.54 so its pins sit in the holes.
+  Top view (rear edge to the right), clockwise from top-left: GND, FAN_TACH (CB GPIO13), FAN_PWM (CB GPIO12), 5V, which
+  matches a real Compute Blade's fan-unit port. Looking into the socket from the rear gives the same order.
+* FAN_PWM now reaches pad 2 (258.29, 61.15) around the body side of the TACH pad (x 259.7). FAN_TACH runs into pad 4 (258.29, 58.61)
+  between the rows. The board silk labels are swapped to match (GND/TAC above, 5V/PWM below).
+* The socket body overhangs the rounded rear corner slightly in the 3D view (same position as the CB J10 mapping).
+
+### DRC cleanup (2026-12-22)
+
+* T1 (AGND–GND net-tie, `bitana:NetTie-0.25mm`): the footprint had no `net_tie_pad_groups`, so DRC flagged its copper
+  bridge as a short and a clearance error. The bridge also overlapped each pad by only about 5 µm. Fixed on the board and in
+  `bitana.pretty`: net-tie group "1, 2" declared, and the bridge widened to run pad centre to pad centre.
+* 3V3 stub at (65.79, 39.54) joined to the adjacent 3V3 track end (it stopped 0.4 mm short).
+* Five single-layer vias that only bridged B.Cu track ends (3V3 at 230.84/43.48, 174.22/61.94, 221.2/43.49; LED_LINK at
+  31.02/60.56; IO0 at 77.3/34.85) replaced with short B.Cu segments or removed.
+* Remaining DRC items, to be excluded in the DRC dialog: J5 footprint type (USB4105 is a hybrid SMD + THT-shell part; kept SMD
+  so it stays in the placement file), and the J8 pin-8 parity warning (pin 8 is NC on the symbol; the footprint has no pad 8).
