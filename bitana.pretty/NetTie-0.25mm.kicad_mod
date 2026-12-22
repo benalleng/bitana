@@ -86,9 +86,10 @@
 		)
 	)
 	(attr smd)
+	(net_tie_pad_groups "1, 2")
 	(fp_rect
-		(start -0.1705 -0.135)
-		(end -0.1005 0.115)
+		(start -0.29 -0.135)
+		(end 0.02 0.115)
 		(stroke
 			(width 0.0001)
 			(type solid)
